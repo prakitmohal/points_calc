@@ -2,7 +2,7 @@
 
 I hand wrote Python code 5 years ago that basically brute forced credit card combinations to answer a question: given my spend categories, and the net benefits I receive from each credit card, which ones should I actually carry? If the Amex Plat is $900/year and I get $800/year in benefits, is it worth me paying $100/year to get 5x on Airfare vs another card? I had a bunch of Excel files and while it worked it was super clunky and thought: there must be a better way.
 
-Again I turned to my friend Codex for help and it made this webpage that let me enter all this info and then calculate it within seconds. I don't know how it works. I don't really care how it works. And and I'll let ChatGPT take it from here :) 
+Again I turned to my friend Codex for help and it made this webpage that let me enter all this info and then calculate it within seconds. I don't know how it works. I don't really care how it works. And I'll let ChatGPT take it from here :) 
 
 ## Start here
 
